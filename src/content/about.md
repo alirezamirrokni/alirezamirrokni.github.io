@@ -4,9 +4,6 @@ My interests span machine learning foundations and reliability, including statis
 
 ## Research Interests
 
-My current research focuses on building principled and reliable machine learning systems, ranging from theoretical foundations to modern language and vision-language models. My recent work spans several areas:
+I study how machine learning models can make better use of limited computation and information. In language model reasoning, I’m interested in when it’s worth spending more computation to refine or verify an answer, and how the resulting evidence should change the model’s confidence. A related question is how sequence models can retain and retrieve useful information as their context grows without attending to the full history at every step.
 
-- **Theoretical machine learning and statistics**
-- **Optimization and resource-aware learning**
-- **Interpretability and causal analysis of LLMs and VLMs**
-- **Multimodal and multilingual reasoning**
+I approach these questions through statistical learning, optimization, and experiments with language and vision models. My recent work includes analyzing regularization in performative learning, allocating compute for hyperparameter optimization, and deciding which model responses to send for human review under a fixed budget. I’ve also worked on causal attribution in vision models and on evaluating multimodal and multilingual reasoning.
