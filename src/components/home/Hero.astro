@@ -36,19 +36,24 @@ function isValidHref(href: string): boolean {
 }
 
 function renderSimpleMarkdown(md: string): string {
-  const escaped = escapeHtml(md.replace(/\r\n/g, '\n').trim());
-  return escaped
+  const formatted = escapeHtml(md.replace(/\r\n/g, '\n').trim())
     .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\n- (.*)/g, '<li class="ml-4">$1</li>')
-    .replace(/(<li[\s\S]*?<\/li>)/g, '<ul class="list-disc space-y-1 my-3">$1</ul>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text, href) => {
       if (!isValidHref(href)) return text;
       return `<a href="${href}" class="text-[var(--color-accent)] hover:underline">${text}</a>`;
-    })
-    .replace(/\n\n/g, '</p><p class="mb-4">')
-    .replace(/^/, '<p class="mb-4">')
-    .replace(/$/, '</p>')
-    .replace(/<p class="mb-4">## (.+?)<\/p>/g, '<h2 class="text-xl font-semibold mt-8 mb-3">$1</h2>');
+    });
+
+  return formatted.split(/\n{2,}/).map(block => {
+    if (block.startsWith('## ')) {
+      return `<h2 class="text-xl font-semibold mt-8 mb-3">${block.slice(3)}</h2>`;
+    }
+    const lines = block.split('\n');
+    if (lines.every(line => line.startsWith('- '))) {
+      const items = lines.map(line => `<li class="ml-4">${line.slice(2)}</li>`);
+      return `<ul class="list-disc space-y-1 my-3">${items.join('')}</ul>`;
+    }
+    return `<p class="mb-4">${block}</p>`;
+  }).join('');
 }
 ---
 
