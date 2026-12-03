@@ -121,15 +121,5 @@ function formatAuthorNotes(pub: Publication): string[] {
         )}
       </div>
     </div>
-    {pub.preview && (
-      <a href={`/images/publications/${pub.preview}`} target="_blank" rel="noopener noreferrer" class="hidden sm:block shrink-0" data-lightbox>
-        <img
-          src={`/images/publications/${pub.preview}`}
-          alt=""
-          class="w-24 h-24 md:w-28 md:h-28 rounded-lg object-contain shrink-0 border border-[var(--color-border)] bg-[var(--color-bg)] p-1"
-          loading="lazy"
-        />
-      </a>
-    )}
   </div>
 </div>

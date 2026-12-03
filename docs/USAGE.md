@@ -80,7 +80,6 @@ Publications are stored in `src/content/publications/papers.bib`. Add entries in
   booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
   year      = {2025},
   selected  = {true},
-  preview   = {mywork.png},
   pdf       = {https://arxiv.org/pdf/2025.00000},
   code      = {https://github.com/you/repo},
   video     = {https://youtube.com/watch?v=xxx},
@@ -88,13 +87,9 @@ Publications are stored in `src/content/publications/papers.bib`. Add entries in
 }
 ```
 
-### 2. Add preview images
+### 2. Feature on homepage
 
-Place thumbnail images in `public/images/publications/` and reference them by filename in the `preview` field.
-
-### 3. Feature on homepage
-
-Set `selected: true` on up to 5 papers to display them in the homepage "Selected Publications" widget.
+Set `selected = {true}` on up to 5 papers to display them in the homepage "Selected Publications" widget.
 
 ---
 

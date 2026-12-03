@@ -137,16 +137,6 @@ const venueStyles: Record<string, { bg: string; text: string; dot: string }> = {
               )}
             </div>
           </div>
-          {pub.preview && (
-            <a href={`/images/publications/${pub.preview}`} target="_blank" rel="noopener noreferrer" class="hidden sm:block shrink-0" data-lightbox>
-              <img
-                src={`/images/publications/${pub.preview}`}
-                alt=""
-                class="w-20 h-20 md:w-24 md:h-24 rounded-lg object-contain shrink-0 border border-[var(--color-border)] bg-[var(--color-bg)] p-1"
-                loading="lazy"
-              />
-            </a>
-          )}
         </div>
       </div>
     ))}

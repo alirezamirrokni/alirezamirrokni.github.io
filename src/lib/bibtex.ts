@@ -39,7 +39,6 @@ export function parseBibTeX(bibtex: string): Publication[] {
         ? fields.authororder as 'alpha' | 'beta' | 'none'
         : undefined,
       selected: fields.selected === 'true' || fields.selected === 'yes',
-      preview: fields.preview || undefined,
       bibtexType,
     });
   }

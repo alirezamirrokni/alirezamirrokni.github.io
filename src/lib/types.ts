@@ -15,7 +15,6 @@ export interface Publication {
   equalContribution?: string[];
   authorOrder?: 'alpha' | 'beta' | 'none';
   selected?: boolean;
-  preview?: string;
   bibtexType: string;
 }
 

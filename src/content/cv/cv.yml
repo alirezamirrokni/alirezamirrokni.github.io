@@ -1,19 +1,24 @@
 education:
-  - degree: "B.Sc. in Computer Engineering • GPA 19.85/20 • Rank 1/201"
+  - degree: "B.Sc. in Computer Engineering • GPA 19.85/20 • Rank 1/196"
     institution: "Sharif University of Technology"
     year: "2022 – Present"
     description: "Final-year undergraduate student in Computer Engineering."
 
-  - degree: "Diploma in Mathematics and Physics • GPA 19.60/20"
-    institution: "Shahid Beheshti High School (NODET)"
-    year: "2018 – 2022"
-    description: "National Organization for Development of Exceptional Talents (NODET)."
-
 experience:
+  - title: "Research Assistant"
+    organization: "Massachusetts Institute of Technology (MIT)"
+    start_date: "Nov 2026"
+    end_date: "Present"
+    logo: "/images/logos/mit.webp"
+    logo_alt: "MIT logo"
+    advisors:
+      - name: "Prof. Giannis Daras"
+        url: "https://giannisdaras.com/"
+
   - title: "Research Assistant"
     organization: "Laboratory for Systems, Software and Semantics (LS3)"
     start_date: "Sep 2026"
-    end_date: "Present"
+    end_date: "Oct 2026"
     logo: "/images/logos/ls3.svg"
     logo_alt: "LS3 logo"
     description: "Research on retrieval-augmented generation (RAG), focusing on context pruning and investigating JEV as a reranker to improve retrieval relevance and context efficiency."

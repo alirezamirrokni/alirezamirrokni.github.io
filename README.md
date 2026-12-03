@@ -27,7 +27,6 @@ The static site is created in `dist/`.
 - `src/content/teaching/courses.yml`: teaching and TA experience
 - `src/content/cv/cv.yml`: CV, education, experience, skills, service
 - `public/images/avatar.svg`: replace with your real photo and update `site.config.yml`
-- `public/images/publications/`: paper teaser images
 - `public/images/projects/`: research-area/project images
 
 ## Deploy to GitHub Pages
