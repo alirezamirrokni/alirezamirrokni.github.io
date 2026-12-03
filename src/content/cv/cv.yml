@@ -11,7 +11,7 @@ experience:
     end_date: "Present"
     logo: "/images/logos/mit.webp"
     logo_alt: "MIT logo"
-    description: "Research on likelihood profiles in diffusion models, investigating what pixel-level contributions to an image’s negative log-likelihood reveal about its structure and how they can guide image generation and reconstruction."
+    description: "Research on diffusion models, focusing on likelihood profiles for image generation and reconstruction."
     advisors:
       - name: "Prof. Giannis Daras"
         url: "https://giannisdaras.com/"
