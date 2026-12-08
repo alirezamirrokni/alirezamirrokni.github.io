@@ -1,6 +1,6 @@
 import type { Publication } from './types';
 
-export function parseBibTeX(bibtex: string): Publication[] {
+export function parseBibTeX(bibtex: string, { sortByYear = true } = {}): Publication[] {
   const entries: Publication[] = [];
   const entryRegex = /@(\w+)\s*\{\s*([^,]*?)\s*,([\s\S]*?)(?=\n\s*@|\s*$)/g;
   let match: RegExpExecArray | null;
@@ -42,7 +42,7 @@ export function parseBibTeX(bibtex: string): Publication[] {
       bibtexType,
     });
   }
-  return entries.sort((a, b) => b.year - a.year);
+  return sortByYear ? entries.sort((a, b) => b.year - a.year) : entries;
 }
 
 function parseFields(body: string): Record<string, string> {
