@@ -24,8 +24,6 @@ experience:
     logo_alt: "LS3 logo"
     description: "Research on retrieval-augmented generation (RAG), focusing on context pruning and investigating JEV as a reranker to improve retrieval relevance and context efficiency."
     advisors:
-      - name: "Prof. Ebrahim Bagheri"
-        url: "https://ischool.utoronto.ca/faculty-profile/bagheri-ebrahim/"
       - name: "Dr. Negar Arabzadeh"
         url: "https://negara.info/"
 
