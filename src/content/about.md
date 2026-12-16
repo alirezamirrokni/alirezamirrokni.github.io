@@ -1,6 +1,4 @@
-I am a final-year undergraduate student in Computer Engineering at **Sharif University of Technology**.
-
-I’m interested in how machine learning models reason under uncertainty and use computation and memory efficiently. I currently work at MIT with [Prof. Giannis Daras](https://giannisdaras.com/). I interned at EPFL’s Machine Learning and Optimization Laboratory (MLO) with [Prof. Martin Jaggi](https://people.epfl.ch/martin.jaggi?lang=en) and at ISTA with [Prof. Marco Mondelli](https://marcomondelli.com/). See my [CV](/cv) for more on my research experience.
+I am a final-year undergraduate student in Computer Engineering at **Sharif University of Technology**. I’m interested in how machine learning models reason under uncertainty and use computation and memory efficiently. I currently work at MIT with [Prof. Giannis Daras](https://giannisdaras.com/). I interned at EPFL’s Machine Learning and Optimization Laboratory (MLO) with [Prof. Martin Jaggi](https://people.epfl.ch/martin.jaggi?lang=en) and at ISTA with [Prof. Marco Mondelli](https://marcomondelli.com/). See my [CV](/cv) for more on my research experience.
 
 ## Research Interests
 
